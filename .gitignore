@@ -1,0 +1,6 @@
+*.key
+*.pem
+private/
+*.sr1
+*.p12
+.env
